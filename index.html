@@ -19,7 +19,11 @@
           --rule: #242a33;
         }
       }
-      * { margin: 0; padding: 0; box-sizing: border-box; }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
       body {
         min-height: 100svh;
         display: grid;
@@ -27,18 +31,35 @@
         padding: 2rem;
         background: var(--bg);
         color: var(--fg);
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          sans-serif;
       }
-      main { width: 100%; max-width: 48rem; }
+      main {
+        width: 100%;
+        max-width: 48rem;
+      }
       h1 {
         font-size: clamp(2rem, 5vw, 3.25rem);
         font-weight: 700;
         letter-spacing: -0.03em;
         line-height: 1.05;
       }
-      .sub { margin-top: 0.75rem; color: var(--muted); font-size: 1.0625rem; }
-      ul { list-style: none; margin-top: 3rem; border-top: 1px solid var(--rule); }
-      li { border-bottom: 1px solid var(--rule); }
+      .sub {
+        margin-top: 0.75rem;
+        color: var(--muted);
+        font-size: 1.0625rem;
+      }
+      ul {
+        list-style: none;
+        margin-top: 3rem;
+        border-top: 1px solid var(--rule);
+      }
+      li {
+        border-bottom: 1px solid var(--rule);
+      }
       a {
         display: flex;
         align-items: baseline;
@@ -48,15 +69,29 @@
         text-decoration: none;
         transition: padding-left 220ms cubic-bezier(0.2, 0, 0.1, 1);
       }
-      a:hover, a:focus-visible { padding-left: 1rem; }
+      a:hover,
+      a:focus-visible {
+        padding-left: 1rem;
+      }
       .idx {
         font-variant-numeric: tabular-nums;
         font-size: 0.8125rem;
         color: var(--muted);
       }
-      .name { font-size: clamp(1.25rem, 2.5vw, 1.75rem); font-weight: 600; letter-spacing: -0.02em; }
-      .desc { margin-top: 0.3rem; color: var(--muted); font-size: 0.9375rem; }
-      .arrow { margin-left: auto; color: var(--muted); }
+      .name {
+        font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      .desc {
+        margin-top: 0.3rem;
+        color: var(--muted);
+        font-size: 0.9375rem;
+      }
+      .arrow {
+        margin-left: auto;
+        color: var(--muted);
+      }
     </style>
   </head>
   <body>
@@ -70,7 +105,10 @@
             <span class="idx">01</span>
             <span>
               <span class="name">Realevate</span>
-              <span class="desc">Landing page — marquee, split-text reveals, image counter.</span>
+              <span class="desc"
+                >Landing page — marquee, split-text reveals, image
+                counter.</span
+              >
             </span>
             <span class="arrow">&rarr;</span>
           </a>
@@ -80,7 +118,44 @@
             <span class="idx">02</span>
             <span>
               <span class="name">Sticky Cards</span>
-              <span class="desc">Scroll-pinned card deck that deals each card to the back.</span>
+              <span class="desc"
+                >Scroll-pinned card deck that deals each card to the back.</span
+              >
+            </span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="/curtains/">
+            <span class="idx">03</span>
+            <span>
+              <span class="name">Curtains</span>
+              <span class="desc"
+                >Vertical divs with hovering effect and a cool color
+                pattern.</span
+              >
+            </span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="/cards-3d/">
+            <span class="idx">04</span>
+            <span>
+              <span class="name">3d Cards</span>
+              <span class="desc"
+                >3d scrolling behavior of cards over each other.</span
+              >
+            </span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="/3d-infinite-slider/">
+            <span class="idx">05</span>
+            <span>
+              <span class="name">Infinite Slider</span>
+              <span class="desc">.</span>
             </span>
             <span class="arrow">&rarr;</span>
           </a>
